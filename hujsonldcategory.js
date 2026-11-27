@@ -62,7 +62,8 @@ function huInitCategorySchema() {
       const offersObj = {
         "@type": "Offer",
         "price": price,
-        "priceCurrency": currency
+        "priceCurrency": currency,
+         "availability": "https://schema.org/InStock"
       };
 
       // Attach strikethrough price specification if found
