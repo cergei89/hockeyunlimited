@@ -1,10 +1,10 @@
 function huInitProductSchema() {
   function buildOrUpdateProductSchema() {
-    // 0. Strip root Product microdata so Google only reads the JSON-LD schema
+    /* 0. Strip root Product microdata so Google only reads the JSON-LD schema
     document.querySelectorAll('div[itemscope][itemtype="https://schema.org/Product"]').forEach(el => {
       el.removeAttribute('itemscope');
       el.removeAttribute('itemtype');
-    });
+    });*/
     // 1. Extract core metadata from Open Graph & DOM
     const name = document.querySelector('meta[property="og:title"]')?.getAttribute('content')?.trim() || document.title;
 
@@ -42,6 +42,14 @@ function huInitProductSchema() {
       }
       oldPrice = cleaned;
     }
+
+    /*4.1 Fix Vilkas AggregateRating microdata
+    const ratingContainer = mainArea.querySelector('[itemprop="aggregateRating"]');
+
+    if (ratingContainer) {
+      ratingContainer.setAttribute('itemscope', '');
+      ratingContainer.setAttribute('itemtype', 'https://schema.org/AggregateRating');
+    }*/
 
     // 5. Extract Availability (Checks selected variation dropdown first, then epConfig, defaults to InStock)
     let availability = "https://schema.org/InStock"; 
@@ -147,7 +155,7 @@ function huInitProductSchema() {
       }
     });
 
-  // Strip microdata from reviews and ratings to eliminate conflict with JSON-LD
+  /* Strip microdata from reviews and ratings to eliminate conflict with JSON-LD
   document.querySelectorAll('[itemscope]').forEach(el => {
     const type = el.getAttribute('itemtype') || '';
     if (
@@ -158,7 +166,7 @@ function huInitProductSchema() {
       el.removeAttribute('itemscope');
       el.removeAttribute('itemtype');
     }
-  });
+  });*/
 
     // 8. Build Offer Object
     const offersObj = {
