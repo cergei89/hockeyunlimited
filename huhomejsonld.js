@@ -15,8 +15,6 @@ function huStartJSONLD() {
 
     if (!offers.length) return false;
 
-    console.log('JSON-LD: Found', offers.length, 'products');
-
     huGenerateCleanJSONLD();
 
     if (observer) observer.disconnect();
