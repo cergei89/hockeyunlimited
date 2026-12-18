@@ -46,27 +46,24 @@ text-decoration: underline;
 */
 
 /*huribbonlink uusi start*/
-.huribbonlink {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    line-height: 1.1 !important;
-}
-
 .huribbonlink span {
     display: block;
     margin: 0 !important;
     padding: 0 !important;
+    line-height: 1 !important;
     white-space: nowrap !important;
 }
 
 .huribbonlink a {
+    display: inline;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1 !important;
     text-decoration: none;
 }
 
 .huribbonlink a:hover {
+    color: white;
     text-decoration: underline;
 }
 /*huribbonlink uusi end*/
