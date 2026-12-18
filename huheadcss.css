@@ -19,7 +19,7 @@ margin: 0px !important;
 
 
 /*HU Ribbon*/
-
+/*huribbonlink vanha
 .huribbon{
 height: 30px;
 background-color: red;
@@ -33,7 +33,7 @@ margin: 0;
 padding: 0;
 }
 
-/*huribbonlink vanha
+
 .huribbonlink{
 color: white;
 text-decoration: none;
@@ -46,13 +46,23 @@ text-decoration: underline;
 */
 
 /*huribbonlink uusi start*/
-.huribbon {
-    background-color: red !important;
-    padding: 8px 0 !important;
-    box-sizing: border-box !important;
-    height: auto !important;
-    min-height: 0 !important;
+
+.huribbon{
+height: 30px;
+background-color: red;
+color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding-left: 0;
+padding-right: 0;
+padding-top: 6px;
+padding-bottom: 6px;
 }
+
 
 .huribbonlink {
     display: flex;
