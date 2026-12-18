@@ -146,10 +146,10 @@ function huRibbon(){
     text: '<div class="huribbonlink"><span>Tilaa ennen 21.12. Jouluksi</span><span><a href="https://www.hockeyunlimited.fi/Kanta-asiakasklubi" target="_blank">Rekisteröidy ja saa 5€ bonuspisteinä!</a></span></div>',
 },
 en: {
-    text: '<div class="huribbonlink"><span>Order by 21.12. for Christmas!</span><span><a href="https://www.hockeyunlimited.fi/Loyalty-Club" target="_blank">Join our loyalty club and earn 5€ in bonus points!</a></span></div>',
+    text: '<div class="huribbonlink"><span>Order by 21.12. for Christmas</span><span><a href="https://www.hockeyunlimited.fi/Loyalty-Club" target="_blank">Join our loyalty club and earn 5€ in bonus points!</a></span></div>',
 },
 ru: {
-    text: '<div class="huribbonlink"><span>Закажите до 21.12. к Рождеству!</span><span><a href="https://www.hockeyunlimited.fi/Programma-Loyalnosti" target="_blank">Зарегистрируйтесь и получите 5€ бонусными баллами!</a></span></div>',
+    text: '<div class="huribbonlink"><span>Закажите до 21.12. к Рождеству</span><span><a href="https://www.hockeyunlimited.fi/Programma-Loyalnosti" target="_blank">Зарегистрируйтесь и получите 5€ бонусными баллами!</a></span></div>',
 }
       };
     const t = translations[lang] || translations.fi;
