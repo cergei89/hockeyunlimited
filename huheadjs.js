@@ -143,7 +143,7 @@ function huRibbon(){
     const lang = document.documentElement.lang || 'fi';
     let translations = {
         fi: {
-          text: '<a class="huribbonlink" href="https://www.hockeyunlimited.fi/Kanta-asiakasklubi" target="_blank">Liity kanta-asiakasklubiimme ja ansaitse 5€:n etu bonuspisteinä!</a>',
+          text: '<a class="huribbonlink" href="https://www.hockeyunlimited.fi/Kanta-asiakasklubi" target="_blank">Tilaa ennen 21.12. Jouluksi. Rekisteröidy ja saa 5€ bonuspisteinä!</a>',
         },
         en: {
           text: '<a class="huribbonlink" href="https://www.hockeyunlimited.fi/Loyalty-Club" target="_blank">Join our loyalty club and earn 5€ in bonus points to your account!</a>',
