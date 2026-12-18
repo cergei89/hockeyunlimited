@@ -55,6 +55,7 @@ text-decoration: none;
     margin: 0;
     padding: 0;
     text-decoration: none;
+    white-space: nowrap;
 }
 /*huribbonlink uusi end*/
 
