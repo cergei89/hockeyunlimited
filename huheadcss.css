@@ -55,6 +55,7 @@ text-decoration: underline;
 }
 
 .huribbonlink a {
+    color: white;
     display: inline;
     margin: 0 !important;
     padding: 0 !important;
