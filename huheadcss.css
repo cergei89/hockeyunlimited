@@ -47,10 +47,13 @@ text-decoration: underline;
 
 /*huribbonlink uusi start*/
 .huribbon {
-    padding-top: 6px !important;
-    padding-bottom: 6px !important;
-    box-sizing: border-box;
+    background-color: red !important;
+    padding: 8px 0 !important;
+    box-sizing: border-box !important;
+    height: auto !important;
+    min-height: 0 !important;
 }
+
 .huribbonlink {
     display: flex;
     flex-direction: column;
@@ -60,7 +63,8 @@ text-decoration: underline;
     line-height: 1.1 !important;
     gap: 3px;
     width: 100%;
-    padding: 6px 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
 }
 
 .huribbonlink span {
