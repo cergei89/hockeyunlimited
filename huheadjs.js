@@ -110,7 +110,7 @@ setTimeout(function() {
 };
 /*HU PopUp Script Bonus End*/
 
-/*HU Bonus Ribbon Start*/
+/*HU Bonus Ribbon Start
 
 function huRibbon(){
   let navbar = document.querySelector(".HorizontalNavBar");
@@ -135,3 +135,29 @@ function huRibbon(){
   }
 }
 /*HU Bonus Ribbon End*/
+
+/*HU Bonus Ribbon Start Uusi*/
+function huRibbon(){
+  let navbar = document.querySelector(".HorizontalNavBar");
+  if (navbar) {
+    const lang = document.documentElement.lang || 'fi';
+    let translations = {
+        fi: {
+          text: '<a class="huribbonlink" href="https://www.hockeyunlimited.fi/Kanta-asiakasklubi" target="_blank">Liity kanta-asiakasklubiimme ja ansaitse 5€:n etu bonuspisteinä!</a>',
+        },
+        en: {
+          text: '<a class="huribbonlink" href="https://www.hockeyunlimited.fi/Loyalty-Club" target="_blank">Join our loyalty club and earn 5€ in bonus points to your account!</a>',
+        },
+        ru: {
+          text: '<a class="huribbonlink" href="https://www.hockeyunlimited.fi/Programma-Loyalnosti" target="_blank">Присоединяйтесь к нашей программе лояльности и получите 5€ в виде бонусных баллов!</a>',
+        }
+      };
+    const t = translations[lang] || translations.fi;
+    let ribbon = document.createElement("div");
+    ribbon.classList.add("huribbon");
+    ribbon.innerHTML = t.text;
+    navbar.insertAdjacentElement("afterend", ribbon);
+  }
+}
+/*HU Bonus Ribbon End Uusi*/
+
